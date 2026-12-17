@@ -9,14 +9,11 @@
 <meta name="theme-color" content="#0A0A0A">
 <!--
   PLACEHOLDERS POR LLENAR (todos visibles en la página con borde punteado azul, clase .ph):
-  {{VSL}}                    video de 1 min → assets/vsl.mp4 (+ portada opcional assets/vsl-portada.jpg)
+  VSL: assets/vsl.mp4 + assets/vsl-portada.jpg (listo, v5 del 16-dic)
   {{LINK_COMPRA}}            link de Hotmart: se pone UNA vez en la constante CHECKOUT_URL (final del archivo)
   {{FECHA_INICIO}}           fecha de apertura / inicio de la ronda
   (precio de lanzamiento: $199 USD, confirmado por el usuario el 2-dic-2026)
   {{LINK_1A1}}               link de pago o agenda del plan 1:1 ($1,500 USD, 3 meses): constante CHECKOUT_URL_1A1
-  {{FORMA_PAGO_1A1}}         si el 1:1 es pago único o en cuotas (el 1:1 quedó con 5 cupos, 6 sesiones de 60 min; cambiar si no aplica)
-  {{PRECIO_SIGUIENTE}}      precio después del disparador (el documento propone $249, luego $299)
-  {{DISPARADOR}}             fecha de cierre o número de cupos (sin decidir)
 -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -550,12 +547,12 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;
 
     <div class="vsl rv d3">
       <div class="vsl-in">
-        <div class="vsl-tag mono"><span class="live"></span>Mira esto primero · 1 min</div>
+        <div class="vsl-tag mono"><span class="live"></span>Mira esto primero · 1:27</div>
         <div class="eq" id="eq" aria-hidden="true"></div>
         <video class="media-vsl" id="vsl" controls playsinline preload="metadata" poster="assets/vsl-portada.jpg" data-src="assets/vsl.mp4" hidden></video>
         <div class="ph-block">
           <div class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></div>
-          <span>{{VSL}} · assets/vsl.mp4</span>
+          <span>Cargando video…</span>
         </div>
       </div>
     </div>
@@ -969,7 +966,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;
           <li><svg><use href="#i-check"/></svg><div>Bonus · El negocio de la música <small>contratos, regalías mecánicas y publishing en BMI</small></div></li>
         </ul>
         <a class="btn buy" href="#precio">Quiero mi lugar en el Sprint <svg><use href="#i-arrow"/></svg></a>
-        <p class="escala">Precio de lanzamiento para los primeros inscritos. Sube a <span class="ph">{{PRECIO_SIGUIENTE}}</span> cuando <span class="ph">{{DISPARADOR}}</span>. Pago seguro por Hotmart.</p>
       </article>
       <article class="card price vip rv d1">
         <span class="badge mono">Solo 5 cupos</span>
@@ -992,7 +988,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;
           <li><svg><use href="#i-check"/></svg><div><b>Tu ruta hacia los sellos grandes</b> <small>a qué sellos enviar, cómo armar tu pitch y en qué momento</small></div></li>
         </ul>
         <a class="btn buy-1a1" href="#precio">Quiero mi mentoría 1:1 <svg><use href="#i-arrow"/></svg></a>
-        <p class="escala">No vendo firmas: vendo el camino. Si tu música llega al nivel, la puerta está abierta. Pago <span class="ph">{{FORMA_PAGO_1A1}}</span>.</p>
       </article>
       <article class="card guarantee rv d2">
         <div class="seal" aria-hidden="true">
